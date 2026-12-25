@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "woongjin warns of possible sap b1 data leak nbntv global",
+      "title": "Woongjin warns of possible SAP B1 data leak — NBNTV Global",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBialVXb3VCQVpicE8tbEY0S25ueXVfMjhGS3BKSEVHdGx6aGp0MV9VYld0R1lMSlBnZFF3dnozb3l3MkNQcnhFRjNRX2ZySGJHTEppeVYwZHIyTFkzWHNfRU5IYVJWRGhIVldya3ZLdw?oc=5",
+      "date": "2026-12-25T00:12:48.000Z",
+      "snippet": "Woongjin warns of possible SAP B1 data leak — NBNTV Global 내외경제TV",
+      "publisher": "내외경제TV",
+      "feed": "Google News",
+      "category": "Other",
+      "summary": "Woongjin warns of a possible SAP B1 data leak.",
+      "why": "It directly involves SAP Business One and may affect customers using the ERP.",
+      "ai": true
+    },
+    {
       "id": "consultare customer appreciation day highlights sap business one innovations and future roadmap",
       "title": "Consultare Customer Appreciation Day Highlights SAP Business One Innovations and Future Roadmap",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0FwY1pPdDJYSmNKSy1VbzhaWnpNbzRqU0lOcXkxSXdGVU1xc2hqNDdXUktVSjFvM3NGY0kyLVlGV1RqVWVpYzZzMy1KdmhDMDVXbHkwR1dVM3h6OGpLMHZJTXNqZElhTlgwU3RJVWlIQlRUWERWSDQ0NmF0OWRPMTZWeG5wcXljTTZOR2ZZWU5iU0xmVURXaVdOTmw?oc=5",
@@ -130,8 +143,13 @@
     "ntt data business solutions making enterprise software work",
     "randall k fields chairman and ceo repositrak",
     "datakulture launches bizweave to make legacy data ready for analytics and ai",
-    "the white communication confirms data leak nbntv global"
+    "the white communication confirms data leak nbntv global",
+    "world of goblins reveals 2027 update roadmap nbntv global",
+    "woongjin confirms employee data leak nbntv global",
+    "hilokal breach exposes user applicant data nbntv global",
+    "woongjin warns of possible sap b1 data leak nbntv global",
+    "liveklass hit by second data breach nbntv global"
   ],
-  "lastChecked": "2026-12-25T05:27:05.486Z",
+  "lastChecked": "2026-12-25T13:26:18.333Z",
   "lastAiError": null
 }
